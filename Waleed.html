@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sequential Options</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 20px;
+    }
+
+    #options {
+      width: 200px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Select Option:</h1>
+  <select id="options">
+    <option value="general">General Settings</option>
+    <option value="printer">Choose Printer</option>
+    <option value="printToFile">Print to File...</option>
+    <option value="preferences">Printing Preferences</option>
+    <option value="findPrinter">Find Printer...</option>
+    <option value="saveSettings">Save Settings</option>
+  </select>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const optionsDropdown = document.getElementById('options');
+
+      const handleOptionChange = () => {
+        switch (optionsDropdown.value) {
+          case 'general':
+            displayGeneralSettings();
+            break;
+          case 'printer':
+            openPrinterSelection();
+            break;
+          case 'printToFile':
+            printToFile();
+            break;
+          case 'preferences':
+            openPrintingPreferences();
+            break;
+          case 'findPrinter':
+            findPrinters();
+            break;
+          case 'saveSettings':
+            saveSettings();
+            break;
+          default:
+            alert('Unknown option selected!');
+        }
+      };
+
+      const displayGeneralSettings = () => {
+        alert('General settings selected!');
+        // Add your logic for general settings here
+      };
+
+      const openPrinterSelection = () => {
+        alert('Opening printer selection...');
+        // Add your logic for opening printer selection here
+      };
+
+      const printToFile = () => {
+        alert('Printing to file...');
+        // Add your logic for printing to file here
+      };
+
+      const openPrintingPreferences = () => {
+        alert('Opening printing preferences...');
+        // Add your logic for opening printing preferences here
+      };
+
+      const findPrinters = () => {
+        alert('Searching for printers...');
+        // Add your logic for finding printers here
+      };
+
+      const saveSettings = () => {
+        alert('Saving settings...');
+        // Add your logic for saving settings here
+      };
+
+      optionsDropdown.addEventListener('change', handleOptionChange);
+    });
+  </script>
+</body>
+
+</html>

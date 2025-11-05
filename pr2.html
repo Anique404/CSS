@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .name{
+      height: 100px;
+      background-color:lightcyan;
+
+    }
+
+    .menu {
+      display: flex;
+      justify-content: space-around;
+      background-color: #f2f2f2;
+      padding: 10px;
+    }
+
+    .category {
+      cursor: pointer;
+    }
+
+    .submenu {
+      word-spacing: 120px;
+      display: none;
+      padding: 10px;
+    }
+
+    .menuItem {
+      margin: 5px 0;
+      border-bottom: 1px solid #ccc;
+      padding: 5px;
+    }
+    .name{
+        text-align: center;
+    }
+    .bottom{
+  background-color:lightcyan;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  padding: 35px;
+}
+.Navigation_2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff; 
+      border: 2px solid rgba(0, 0, 0, 0.351); 
+      padding-left: 50px;
+      padding-right: 50px;
+    }
+    .Navigation_2 .video {
+      padding: 0 10px;
+    }
+  </style>
+  <title>Restaurant Menu</title>
+</head>
+<nav class="Navigation_2">
+    <div class="video">
+      <video src="Burger.mp4" type="video/mp4" height="230px" width="360px" autoplay loop muted></video>
+    </div>
+  
+    <div class="video">
+      <video src="karahiadd.mp4" type="video/mp4" height="230px" width="360px" autoplay loop muted></video>
+    </div>
+  
+    <div class="video">
+      <video src="drinkadd.mp4" type="video/mp4" height="230px" width="360px" autoplay loop muted></video>
+    </div>
+  </nav>
+<div class="name">
+    <h1>tasty Tadka Hub</h1>
+</div>
+
+<body>
+  <div class="menu">
+    <div class="category" onclick="showSubMenu('desi')">Desi</div>
+    <div class="category" onclick="showSubMenu('fastfood')">FastFood</div>
+    <div class="category" onclick="showSubMenu('drinks')">Drinks</div>
+  </div>
+  <main>
+    <div class="submenu" id="desiMenu">
+
+      <!-- Desi Menu Items -->
+      <div class="menuItem" onclick="showSubMenu('biryani')">Biryani</div>
+      <div class="menuItem" onclick="showSubMenu('naan')">NAAN</div>
+      <div class="menuItem" onclick="showSubMenu('chickenkarahi')">ChickenKarahi</div>
+      <div class="menuItem" onclick="showSubmenu('nihari')">Nihari- <span class="price">Rs1300</span>
+        <label> Quantity<input type="text"></label>
+        <input type="submit" name="send" value="Order">
+      </div>
+      <div class="menuItem">Haleem- <span class="price">Rs1750</span>
+        <label> Quantity<input type="text"></label>
+        <input type="submit" name="send" value="Order">
+
+      </div>
+      <div class="menuItem">ChapliKebab- <span class="price">Rs200</span>
+        <label> Quantity<input type="text"></label>
+        <input type="submit" name="send" value="Order">
+
+      </div>
+      <!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="fastfoodMenu">
+      
+      <!-- Fast Food Menu Items -->
+      <div class="menuItem" onclick="showSubMenu('burger')">Burger</div>
+      <div class="menuItem" onclick="showSubMenu('pizza')">Pizza</div>
+      <div class="menuItem" onclick="showSubMenu('fries')">FrenchFries</div>
+      <!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="drinksMenu">
+     
+     <!-- Drinks Menu Items -->
+<div class="menuItem">Soda - <span class="price">Rs.250</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">IcedTea - <span class="price">Rs300</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">Smoothie - <span class="price">Rs450</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="chickenkarahiMenu">
+      
+     <!-- Chicken Karahi Menu Items -->
+<div class="menuItem">ChickenBlackPepperKarahi - <span class="price">Rs1300</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">ChickenCreamyKarahi - <span class="price">Rs1350</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">ChickenSpicyRedKarahi - <span class="price">Rs1320</span>
+  <label> Quantity<input type="text"></label>
+ <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="burgerMenu">
+      
+     <!-- Burger Menu Items -->
+<div class="menuItem">ClassicBurger - <span class="price">Rs.1800</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">Cheeseburger - <span class="price">Rs.2000</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">VeggieBurger - <span class="price">Rs760</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="pizzaMenu">
+      
+      <!-- Pizza Menu Items -->
+<div class="menuItem">MargheritaPizza - <span class="price">Rs.2000</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">PepperoniPizza - <span class="price">Rs.2250</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">VegetarianPizza - <span class="price">Rs.2220</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="friesMenu">
+      <!--<h2>French Fries Menu</h2>-->
+      
+<!-- French Fries Menu Items -->
+<div class="menuItem">RegularFries - <span class="price">Rs.100</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">CheeseFries - <span class="price">Rs.120</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">SweetPotatoFries - <span class="price">Rs.110</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="biryaniMenu">
+      
+     <!-- Biryani Menu Items -->
+<div class="menuItem">ChickenBiryani - <span class="price">Rs.250</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">VegetableBiryani - <span class="price">Rs.200</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+    <div class="submenu" id="naanMenu">
+      
+<!-- NAAN Menu Items -->
+<div class="menuItem">GarlicNAAN - <span class="price">Rs.70</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<div class="menuItem">ButterNAAN - <span class="price">Rs.60</span>
+  <label> Quantity<input type="text"></label>
+  <input type="submit" name="send" value="Order">
+</div>
+<!-- Add more items as needed -->
+    </div>
+   
+   
+  </main>
+
+  <section class="bottom">
+    <div class="images">
+        
+      <a href="Project No 5.html">
+       <img src="logo.png">
+    </a> 
+     </div>
+
+    <div>
+      <h1>Main Links</h1>
+      <li>Order Tracking</li>
+      <li>New Order</li>
+      <li>Contact Us</li>
+      <li>News&Blogs</li>
+    </div>
+
+    <div>
+      <h1>Support</h1>
+      <li>About Us</li>
+      <li>Privacy&Policy</li>
+      <li>Terms&Conditions</li>
+    </div>
+
+    <div>
+      <h1>Contact</h1>
+      <label>EMAIL:</label>
+     <input type="email" placeholder="Enter Your Email" >
+    </div>
+
+  </section>
+
+  <script>
+    function showSubMenu(category) {
+      // Hide all submenus
+      var submenus = document.querySelectorAll('.submenu');
+      submenus.forEach(function (submenu) {
+        submenu.style.display = 'none';
+      });
+
+      // Show the selected submenu
+      var selectedMenu = document.getElementById(category + 'Menu');
+      selectedMenu.style.display = 'block';
+    }
+  </script>
+</body>
+</html>

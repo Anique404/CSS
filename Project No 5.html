@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script
+    src="https://kit.fontawesome.com/7a4b62b0a4.js"
+    crossorigin="anonymous"
+  ></script>
+  
+  <style>
+    *{
+
+padding: 0;
+margin: 0;
+    }
+    body{
+        line-height: 1.4;
+        font-weight: 300;
+    }
+    .topsection{
+        display: flex;
+        height: 150px;
+        box-shadow: 5px 5px 5px rgba(1, 1, 1, 0.05);
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgba(250, 235, 215, 0.534);
+      
+        
+    }
+    .logo{
+
+        padding-left: 100px;
+  
+    }
+    .baricon{
+        font-size: 40px;
+        padding-right: 100px;
+        transition: 0.3s;
+    }
+    .baricon:hover{
+      transform: scale(1.1);
+    }
+    
+    .herosection{
+        display: flex;
+        gap: 30px;
+        max-width: 1500px;
+        margin: 0 auto;
+        align-items: center;
+  
+
+    }
+    .image1{
+      font-size: 40px;
+    }
+    .tag{
+        font-size: 24px;
+        color: white;
+        width: 270px;
+        background-color:forestgreen;
+        align-self:flex-start;
+        margin-bottom: 20px;
+    }
+   
+    .about h1{
+        font-size: 35px;
+        margin-bottom: 20px;
+
+    }
+    .about p{
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+    .butt{
+        font-size: 24px;
+        background-color: orangered;
+        color: white;
+        transition: 0.3s;
+    }
+    .butt:hover{
+      transform: scale(1.1);
+    }
+
+    .work {
+        display:flex; 
+        gap: 50px;
+        width: 1000px;
+        margin: auto;
+        justify-content: space-between;
+        align-items: center;
+
+     
+      }
+      .card{
+        width: 280px;
+        height: 200px;
+        box-shadow: 3px 3px 3px rgba(1, 1,1,1.1);
+        margin: auto;
+        margin-top: 40px;
+        margin-bottom: 60px;
+
+        transition: 0.4s;
+      }
+      .card:hover{
+        transform: scale(1.2);
+      }
+
+
+      .menu {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 50px ;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.tag2 {
+  margin: auto;
+  font-size: 30px;
+  color: white;
+  text-align: center;
+  background-color:darkgreen;
+  transition: 0.3s;
+}
+
+.tag2:hover{
+  transform: scale(1.1);
+}
+.menu h2{
+    font-size: 50px;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+  grid-template-areas:
+    "I1 I1 I2 I3"
+    "I1 I1 I2 I7"
+    "I4 I5 I6 I7";
+}
+
+.item1 {
+  grid-area: I1;
+}
+.item2 {
+  grid-area: I2;
+}
+.item3 {
+  grid-area: I3;
+}
+.item4 {
+  grid-area: I4;
+}
+.item5 {
+  grid-area: I5;
+}
+.item6 {
+  grid-area: I6;
+}
+.item7 {
+  grid-area: I7;
+}
+
+.grid_img{
+  transition: 0.3s;
+}
+.grid_img:hover{
+  transform: scale(1.1);
+}
+
+.bottom{
+  background-color:blanchedalmond;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  padding: 50px;
+}
+
+.Navigation{
+border: 3px rgba(0, 0, 0, 0.33) solid;
+
+font-size: 35px;
+height: 100vh;
+width: 220px;
+
+text-align: center;
+
+}
+Navigation.h1{
+  background-color: brown;
+}
+
+section {
+  position: relative;
+}
+
+.Navigation_2 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  background-color: #fff; 
+  border: 2px solid rgba(0, 0, 0, 0.351); 
+
+}
+.Navigation_2 .add {
+  padding-top: 10px;
+  padding-left: 10px;
+}
+.Navigation_2 .video {
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+
+}
+  </style>
+</head>
+<body>
+    
+    <section class="topsection">
+        <div class="logo">
+            <img src="logo.png">
+        </div>
+        
+    </section>
+
+        <section>
+          <hr>
+        <div class="herosection">
+
+          <nav class="Navigation">
+            <ul>
+              <h1>Restaurant Names</h1>
+              <hr>
+              <hr>
+              <a href="pr.html">
+                <li>Spicy Heaven</li>
+              </a>
+              <hr>
+              <a href="pr1.html">
+                <li>Flavours of Desi Light</li>
+              </a>
+              <hr>
+              <a href="pr2.html">
+                <li>tasty Tadka Hub</li>
+              </a>
+              <hr>
+              <a href="pr3.html">
+                <li>Desi Cravings</li>
+              </a>
+              <hr>
+              <a href="pr4.html">
+                <li>Desi Fusion Grill</li>
+              </a>
+              <hr>
+            </ul>
+          </nav>
+
+          <nav class="Navigation_2">
+            
+            <div class="video">
+              
+              <video src="Burger.mp4" type="video/mp4" height="230px" width="230px" autoplay loop muted></video>
+            </div>
+            
+
+            <div class="video">
+              <video src="karahiadd.mp4" type="video/mp4" height="230px" width="230px" autoplay loop muted></video>
+            </div>
+
+            <div class="video">
+              <video src="drinkadd.mp4" type="video/mp4" height="230px" width="230px" autoplay loop muted></video>
+            </div>
+
+          </nav>
+
+        <div class="image1">
+             <img src="hero_image.png">
+        </div>
+        <div class="about">
+        <div class="tag">
+            50% Off On All Product
+        </div>
+        <h1>
+            Enjoy Your Delecious Food
+        </h1>
+        <p>
+          From farm-fresh ingredients to artisanal creations,
+        </p>
+        <p>
+          savor the essence of culinary craftsmanship.
+        </p>
+        
+
+        </div>
+       
+    </div>
+    <hr>
+  </section>
+
+   
+
+
+    <div class="menu">
+        <div class="grid">
+          <div class="item1">
+            <img  class="grid_img" src="grid_image1.png" alt="image 1"/>
+          </div>
+          <div class="item2">
+            <img  class="grid_img" src="grid_image2.png" alt="image 2"/>
+          </div>
+          <div class="item3">
+            <img class="grid_img" src="grid_image3.png" alt="image 3"/>
+          </div>
+          <div class="item4">
+            <img class="grid_img" src="grid_image4.png" alt="image 4"/>
+          </div>
+          <div class="item5">
+            <img class="grid_img" src="grid_image5.png" alt="image 5"/>
+          </div>
+          <div class="item6">
+            <img class="grid_img" src="grid_image6.png" alt="image 6"/>
+          </div>
+          <div class="item7">
+            <img class="grid_img" src="grid_image7.png" alt="image 7"/>
+          </div>
+        </div>
+      </div>
+
+      <section class="bottom">
+        <div class="images">
+        
+         <a href="Project No 5.html">
+          <img src="logo.png">
+       </a> 
+        </div>
+
+        <div>
+          <h1>Main Links</h1>
+          <li>Order Tracking</li>
+          <li>New Order</li>
+          <li>Contact Us</li>
+          <li>News&Blogs</li>
+        </div>
+
+        <div>
+          <h1>Support</h1>
+          <li>About Us</li>
+          <li>Privacy&Policy</li>
+          <li>Terms&Conditions</li>
+        </div>
+
+        <div>
+          <h1>Contact</h1>
+          <label>EMAIL:</label>
+         <input type="email" placeholder="Enter Your Email" >
+         <h1>Follow Us</h1>
+         
+         <div class="icon">
+           <i class="fa fa-facebook" aria-hidden="true"></i>
+           <i class="fa fa-twitter" aria-hidden="true"></i>
+           <i class="fa fa-youtube" aria-hidden="true"></i>
+         </div>
+
+        </div>
+
+      </section>
+  
+
+</section>
+</body>
+</html>

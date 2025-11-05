@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu {
+            background-color: #333;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+        }
+
+        .menu ul {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu ul li {
+            position: relative;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 20px;
+            cursor: pointer;
+        }
+
+        .menu ul li:hover {
+            background-color: #555;
+        }
+
+        .overview {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #333;
+            padding: 10px;
+            color: white;
+        }
+
+        .menu ul li:hover .overview {
+            display: block;
+        }
+
+        .search-container {
+            position: relative;
+        }
+
+        #search {
+            width: 180px;
+            padding: 5px;
+            border: none;
+        }
+
+        .search-icon {
+            position: relative;
+            cursor: pointer;
+            font-size: 24px;
+            color: white;
+        }
+
+        button {
+            display: block;
+            margin-top: 5px;
+        }
+
+        .search-options {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: #333;
+            padding: 5px;
+        }
+
+        .search-container:hover .search-options {
+            display: block;
+        }
+        .columns {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-gap: 20px; /* Gap between columns */
+            padding: 20px;
+        }
+
+        .content {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <ul>
+        <li>
+            <a href="#">x GRANTS</a>
+            <div class="overview">
+                <h1>Overview</h1>
+                <p>The Center will award grants of $500 to $10,000 each to support scholars and professionals making important contributions to knowledge, practice, or public understanding of ethics and responsibility in public communication.</p>
+           
+                <h1>Legacy Scholar Grants</h1>
+                <p>Overview
+                    2024 Call for Proposals: Ethics Training In PR, Journalism, Advertising & Strategic Communication
+                    2024 Call for Proposals: Scholar/Practitioner Collaborations
+                    2024 Call for Proposals: Expanding Theory for Integrity in Public Communication
+                    Guidelines for Grant Applications
+                    Terms of Grants
+                    Grant Eligibility
+                    The Final Report
+                    Proposal Submission Form
+                    2023 Call for Grant Proposals
+                    2022 Call for Grant Proposals
+                    Past Calls for Grant Proposals</p>
+            
+                <h1>Legacy Scholar</h1>
+                <p>Current and Former Legacy Scholars
+                    Selected Works of Page Scholars</p>
+            </div>
+        </li>
+
+      
+        <li>
+            <a href="#">+ TEACHING MODULE</a>
+            <div class="overview">
+                <h1>Overview</h1>
+                <p>Researchers from universities around the world contributed in-depth educational modules on important issues facing public relations practitioners today. Topics include digital ethics, transparency, codes of ethics, and more.</p>
+            
+                <h1>Page Center Training</h1>
+                <p>Public Relations Ethics Training Course...</p>
+            </div>
+        </li>
+
+       
+        <li>
+            <a href="#">+ RESEARCH DATABASE</a>
+            <div class="overview">
+                <h1>Page Center Scholar Research Directory</h1>
+                <p>The Page Center has funded more than 300 scholars from colleges, universities, and organizations around the world...</p>
+            </div>
+        </li>
+        <li>
+            <a href="#">+ RESOURCE</a>
+            <div class="overview">
+                <h1>Overview</h1>
+                <p>The Center maintains—and continues to develop—research materials in the area of ethics in public communication and corporate responsibility.</p>
+            
+                <h1>Other Resources</h1>
+                <p>Page Center Graduate Fellowship
+                    Page Center Graduate Student Lab Group
+                    Page Speeches
+                    Page Speech Archive Analysis
+                    Selected Works of Page Scholars
+                    Links of Interest
+                    Speeches written by Arthur W. Page</p>
+          
+                <h1>Oral History Collection</h1>
+                <p>Ethics in Journalism
+                    Ethics in Public Relations</p>
+           
+                <h1>Books</h1>
+                <p>
+                    Talking Green: Exploring Contemporary Issues in Environmental Communications
+                    Ethical Practice of Social Media in Public Relations
+                </p>
+            </div>
+        </li>
+
+        <li>
+            <a href="#">+ EVENT</a>
+            <div class="overview">
+                <h1>Overview</h1>
+                <p>Throughout the year, the Page Center organizes a number of outreach events that support and promote its mission, as well as engage the community in important discussions about ethics and integrity with leaders in public communications.</p>
+           
+                <h1>Page Center Awards</h1>
+                <p>2023 Page Center Awards
+                    Awards Archive</p>
+            
+                <h1>Lecture Series</h1>
+                <p>Professional-in Residence Series</p>
+            </div>
+        </li>
+
+        <li>
+            <a href="#">ABOUT</a>
+            <div class="overview">
+                <h1>Overview</h1>
+                <p>The Arthur W. Page Center for Integrity in Public Communication is a research center at the Bellisario College of Communications at Penn State dedicated to the study and advancement of ethics and responsibility in corporate communication and other forms of public communication.</p>
+           
+                <h1>The Center</h1>
+                <p> Overview
+                    Our People
+                    Advisory Board
+                    Page Center founder Larry Foster
+                    Penn State Partners</p>
+            
+                <h1>Initiatives</h1>
+                <p> Sustainability Communications
+                    Stakeholder Engagement
+                    Corporate Social Responsibility
+                    Digital and Social Media Ethics
+                    Advocacy Communications</p>
+            
+                <h1>Arthur W. Page</h1>
+                <p> About
+                    The Page Principles
+                    Page Speeches</p>
+            </div>
+        </li>
+
+        <li>
+            <a href="#">NEWS</a>
+            <div class="overview">
+                <h1>Cross-institutional collaboration sparks student research on AI, crisis communication</h1>
+                <p>When students from Penn State and the University of Georgia met to kick off a research partnership this past August, they quickly realized they were gaining more than a line item on their CVs. They were getting experience leading collaborative cross-institutional research that will address important topics affecting public communications today.
+
+                    The new colleagues left that initial meeting inspired and tasked with two projects that will examine artificial intelligence and environmental communication through the lenses of crisis and ethics.</p>
+            </div>
+        </li>
+
+        <li>
+            <a href="#">BLOGS</a>
+            <div class="overview">
+                <h1>An interdisciplinary study on how AI affects CSR - Scholar Q&A with Keonyoung Park</h1>
+                <p>If you’ve read the Page Center blog the past couple months (or any news outlet, really), it’ll be no surprise to hear that artificial intelligence technology has affected every inch of public communication. Corporate social responsibility (CSR) – an expectation that companies engage in responsible activities that contribute to community, the environment, and society – is no different. First-time Page Center scholars Keonyoung Park, Hong Kong Baptist University, and Hoyoung Yoon, Ewha Womans University, are leading a project to uncover how AI technology influences and redefines CSR. Park and Yoon will blend their expertise in public relations and computer science to answer a significant question: “What is the extended boundary of corporate social responsibility in the era of AI-assisted communication?” Park discusses the project below. The study is a part of the Page Center’s 2023 call for research proposals on digital analytics.</p>
+            </div>
+        </li>
+    </ul>
+        <div class="search-container">
+            <i class="fas fa-search search-icon" id="searchIcon"></i>
+            <div class="search-options">
+                <input type="search" id="search" placeholder="Search...">
+                <button type="submit">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="columns">
+        <div class="content">
+            <img src="ParkQA.png" alt="Image 1" width="280px" height="230px">
+            <h1>An interdisciplinary study on how AI affects CSR - Scholar Q&A with Keonyoung Park</h1>
+            <p>Page Center scholars Keonyoung Park, Hong Kong Baptist University, and Hoyoung Yoon, Ewha Womans University, are leading a project to uncover how artificial intelligence influences and redefines corporate social responsibility. The scholars will blend their expertise in public relations and computer science to answer a significant question about the topic.</p>
+        </div>
+
+        <div class="content">
+            <img src="WangMenQA.png" alt="Image 2" width="280px" height="230px" >
+            <h1>Adapting organizational tactics for digital internal listening – Scholar Q&A</h1>
+            <p>Page Center scholars Yuan Wang, City University of Hong Kong, and Rita Linjuan Men, University of Florida, are leading a project to help organizations adjust to shifting technologies – in this case, technology that allows organizations to digitally listen using tools like artificial intelligence and social media.</p>
+        </div>
+
+        <div class="content">
+            <img src="temp_file_CCTT_-_Grads21.jpg" alt="Image 3" width="280px" height="230px" >
+            <h1>Cross-institutional collaboration sparks student research on AI, crisis communication</h1>
+            <p>A unique collaboration that combines the strengths of the Page Center at Penn State and the Crisis Communication Think Tank at Georgia will task two student groups with examining artificial intelligence and environmental communication through the lenses of crisis and ethics.</p>
+        </div>
+
+        <div class="content">
+            <img src="ChengQA.png" alt="Image 4" width="280px" height="230px" >
+            <h1>PR as counsel for the ethical use of AI – Scholar Q&A with I-Huei Cheng</h1>
+            <p>The infiltration of AI into nearly all aspects of business may mean new responsibilities for public relations practitioners. Scholars I-Huei Cheng, National Chengchi University; Karla Gower, University of Alabama; and Seow Ting Lee, University of Colorado Boulder, are leading a project that will help reveal some of those responsibilities.</p>
+        </div>
+    </div>
+    
+</body>
+</html>

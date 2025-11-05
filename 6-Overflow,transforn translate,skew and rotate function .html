@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .overflow{
+            width: 500px;
+            height: 500px;
+            font-size: 20px;
+            border: 3px black solid;
+           text-align: center;
+
+
+           /* <!--if you hidden the text which overflow the border--> */
+           overflow: hidden;
+
+
+          /* <!--if you scroll the text than use scroll--> */
+          overflow-y: scroll;
+        }
+.transformtranslate{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+/*
+translate(x-axis-yaxis)
+it gives the spaces from x and y axis
+
+*/
+    transform:translate(300px,50px) ;
+}
+
+.transformskew{
+    width: 200px;
+    height: 200px;
+    border: 3px black solid;
+    /*
+    margin same use as center but it also give the spaces using translate
+    */
+    margin: auto;
+/*
+Skew(,) degree,radian,turn
+we almost use degree it turn the box like a skrew
+
+*/
+
+transform: skew(30deg,30deg);
+   
+}
+
+.transformrotate{
+    width: 200px;
+    height: 200px;
+    border: 3px black solid;
+    /*
+    margin same use as center but it also give the spaces using translate
+    */
+    margin: auto;
+/*
+rotate(degree)
+it rotate the box
+rotatex()
+rotatey()
+rotatez()
+
+*/
+
+transform:rotateZ(70deg);
+   
+}
+
+
+
+    </style>
+</head>
+<body>
+    <center>
+    <div class="overflow">
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut minima a similique, eligendi, blanditiis impedit facilis repellendus ipsa nam assumenda porro fugiat, doloribus perspiciatis nihil reiciendis quod labore aperiam deleniti.
+        </p>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut minima a similique, eligendi, blanditiis impedit facilis repellendus ipsa nam assumenda porro fugiat, doloribus perspiciatis nihil reiciendis quod labore aperiam deleniti.
+        </p>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut minima a similique, eligendi, blanditiis impedit facilis repellendus ipsa nam assumenda porro fugiat, doloribus perspiciatis nihil reiciendis quod labore aperiam deleniti.
+        </p>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut minima a similique, eligendi, blanditiis impedit facilis repellendus ipsa nam assumenda porro fugiat, doloribus perspiciatis nihil reiciendis quod labore aperiam deleniti.
+        </p>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut minima a similique, eligendi, blanditiis impedit facilis repellendus ipsa nam assumenda porro fugiat, doloribus perspiciatis nihil reiciendis quod labore aperiam deleniti.
+        </p>
+    </div>
+
+    <br><br>
+    <hr><hr>
+    <br><br>
+    <br><br>
+
+
+</center>
+
+
+<div class="transformtranslate">
+     
+</div>
+    
+<br><br>
+<br><br>
+<hr><hr>
+<br><br>
+<br><br>
+
+<div class="transformskew">
+     
+</div>
+
+<br><br>
+<br><br>
+<hr><hr>
+<br><br>
+<br><br>
+
+<div class="transformrotate">
+     
+</div>
+
+<br><br>
+<br><br>
+<hr><hr>
+<br><br>
+<br><br>
+
+</body>
+</html>
